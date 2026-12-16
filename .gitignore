@@ -1,0 +1,19 @@
+# generated results of the simulation
+/results/*
+!/results/.gitkeep
+
+# compiled C programs
+/bin/*
+!/bin/.gitkeep
+
+# generated slope rasters
+Sx20.tif
+Sy20.tif
+Sm20.tif
+
+# MATLAB temporary + backup files
+*.asv
+*.autosave
+
+# Mac system files
+.DS_Store
