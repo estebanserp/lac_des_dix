@@ -1,8 +1,8 @@
-# Your Title Here
+# Lac des Dix Catchment Runoff Model
 
 ## Project Description
 
-Describe the purpose of the program.
+The purpose of this program is to...
 
 ### Input files
 
