@@ -2,7 +2,9 @@
 
 ## Project Description
 
-The purpose of this program is to...
+This project was developed as a part of the ENG-270 Computational Methods & Tools course at EPFL by Johann Dicken, Johan Renko and Esteban Serp.
+The model investigates how rainfall intensity and duration influence the water runoff reaching the Lac des Dix in Valais, Switzerland.
+C is used to calculate the terrain slopes, while MATLAB simulates water flow, soil infiltration and discharge into the lake
 
 ### Input files
 
