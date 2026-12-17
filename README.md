@@ -74,9 +74,12 @@ Should one have issues executing the model please address the authors via firstn
 ### Execute
 Once the dependencies are installed:
 1. Clone this git repository in the Terminal:
-   git clone https://github.com/estebanserp/lac_des_dix.git
+2. ```bash
+   git clone https://github.com/estebanserp/lac_des_dix.git 
    cd lac_des_dix
-1. Open "src/catchment_runoff_model.mlx" in MATLAB.
+```
+   
+1. Open "lac_des_dix/src/catchment_runoff_model.mlx" in MATLAB.
 2. In Section 1: Input parameters, specify 2 things:
 - the desired rainfall intensity in mm per hour ("rainfall_intensity")
 - the duration of rainfall in hours ("rainfall_duration")
