@@ -88,7 +88,7 @@ Once the dependencies are installed:
 4. Save the modified script
 5. Klick run in MATLAB.
 
-  (Beware that Scenario 3 or similar conditions may have a runtime up to two hours, with the other 2 scenarios requiring significantly less).
+  (Beware that Scenario 3 or similar conditions may have a runtime up to two hours, the other 2 Scenarios requiring significantly less).
 
 The program automatically generates the slope rasters, classifies the terrain, simulates rainfall–runoff processes and calculates the resulting discharge into the lake.
 
