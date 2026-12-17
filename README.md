@@ -74,19 +74,19 @@ Should one have issues executing the model please address the authors via firstn
 ### Execute
 Once the dependencies are installed:
 1. Clone this git repository in the Terminal:
-2. ```bash
+ ```bash
    git clone https://github.com/estebanserp/lac_des_dix.git 
    cd lac_des_dix
 ```
    
-1. Open "lac_des_dix/src/catchment_runoff_model.mlx" in MATLAB.
-2. In Section 1: Input parameters, specify 2 things:
+2. Open "lac_des_dix/src/catchment_runoff_model.mlx" in MATLAB.
+3. In Section 1: Input parameters, specify 2 things:
 - the desired rainfall intensity in mm per hour ("rainfall_intensity")
 - the duration of rainfall in hours ("rainfall_duration")
 - in case you want to replicate the Scenario 3 or other events exeeding the combination 6mm/h intensity and 9h
   on either parameter, please set the time_step = 1 to 0.5 [s]. This is necessary because our ode-solver is not particularly robust.
-3. Save the modified script
-4. Klick run in MATLAB.
+4. Save the modified script
+5. Klick run in MATLAB.
 
 The program automatically generates the slope rasters, classifies the terrain, simulates rainfall–runoff processes and calculates the resulting discharge into the lake.
 
