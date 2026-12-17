@@ -41,12 +41,17 @@ The following software and librariers are required:
 - MATLAB Mapping Toolbox (necessary to read GeoTIFF files using "readgeoraster", can be installed through MATLAB Add-On Explorer)
 - GCC compiler
 - GDAL development library
+- Git 
 
 For Linux (Ubuntu / EPFL SIE VDI):
 
 Install GCC and GDAL using the terminal:
 ```bash
 sudo apt install gcc libgdal-dev
+```
+Install git using the terminal:
+```bash
+sudo apt install git
 ```
 For Windows:
 Install MSYS2 and run the following command in the MSYS2 UCRT64 terminal:
@@ -62,10 +67,15 @@ Install Homebrew and run the following command in the terminal:
 brew install gcc gdal
 ```
 
+Given the significant runtime of the model we recommend cloning the respoitory and running it on the personal machine. 
+Knowing that the primary recipient of this model uses an Ubuntu environment we list the steps for Linux Ubuntu.
+Should one have issues executing the model please address the authors via firstname.familyname@epfl.ch
 
 ### Execute
-Once the dependencies are installed and the C program has been compiled:
-
+Once the dependencies are installed:
+1. Clone this git repository in the Terminal:
+   git clone https://github.com/estebanserp/lac_des_dix.git
+   cd lac_des_dix
 1. Open "src/catchment_runoff_model.mlx" in MATLAB.
 2. In Section 1: Input parameters, specify 2 things:
 - the desired rainfall intensity in mm per hour ("rainfall_intensity")
@@ -73,11 +83,7 @@ Once the dependencies are installed and the C program has been compiled:
 - in case you want to replicate the Scenario 3 or other events exeeding the combination 6mm/h intensity and 9h
   on either parameter, please set the time_step = 1 to 0.5 [s]. This is necessary because our ode-solver is not particularly robust.
 3. Save the modified script
-4. From the root directory of the repository, run the following command in the terminal:
-
-```bash
-matlab -batch "addpath('src'); catchment_runoff_model"
-```
+4. Klick run in MATLAB.
 
 The program automatically generates the slope rasters, classifies the terrain, simulates rainfall–runoff processes and calculates the resulting discharge into the lake.
 
