@@ -67,7 +67,7 @@ Install Homebrew and run the following command in the terminal:
 brew install gcc gdal
 ```
 
-Given the significant runtime of the model we recommend cloning the respoitory and running it on the personal machine. 
+Given the significant runtime of the model we recommend cloning the repository and running it on the personal machine. 
 Knowing that the primary recipient of this model uses an Ubuntu environment we list the steps for Linux Ubuntu.
 Should one have issues executing the model please address the authors via firstname.familyname@epfl.ch
 
