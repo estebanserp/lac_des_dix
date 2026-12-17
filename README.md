@@ -62,18 +62,6 @@ Install Homebrew and run the following command in the terminal:
 brew install gcc gdal
 ```
 
-### Build
-Before running the model, compile the C program from the root directory of the repository using:
-
-```bash
-mkdir -p bin
-gcc src/pentes_xy_20x20.c -o bin/calculate_slopes $(gdal-config --cflags) $(gdal-config --libs) -lm
-```
-
-The compiled executable is stored in `bin/` and is used to generate the directional and absolute slope rasters from the altitude GeoTIFF.
-
-The executable is generated locally and is not included in the repository.
-
 
 ### Execute
 Once the dependencies are installed and the C program has been compiled:
@@ -82,6 +70,8 @@ Once the dependencies are installed and the C program has been compiled:
 2. In Section 1: Input parameters, specify 2 things:
 - the desired rainfall intensity in mm per hour ("rainfall_intensity")
 - the duration of rainfall in hours ("rainfall_duration")
+- in case you want to replicate the Scenario 3 or other events exeeding the combination 6mm/h intensity and 9h
+  on either parameter, please set the time_step = 1 to 0.5 [s]. This is necessary because our ode-solver is not particularly robust.
 3. Save the modified script
 4. From the root directory of the repository, run the following command in the terminal:
 
