@@ -155,7 +155,7 @@ static CPLErr configurer_bande(GDALRasterBandH bande, const char *nom)
 }
 
 /* Écrit le GeoTIFF au chemin indiqué. Renvoie 0 en cas de succès. */
-int creer_pentes_xy(const char *chemin_entree, const char *chemin_sortie)
+int creer_pentes_xy(const char *chemin_entree = = "../data/height20.tif";, const char *chemin_sortie= = "../data/pentes_3bandes.tif";)
 {
     GDALAllRegister();
     GDALDatasetH entree = GDALOpen(chemin_entree, GA_ReadOnly);
@@ -211,18 +211,15 @@ fin:
     return resultat;
 }
 
-int main(void)
+int main(int argc, char **argv)
 {
-    const char *chemin_entree = "height 20x20.tif";
-    const char *chemin_sortie = "pentes_3bandes.tif";
-
-    int resultat = creer_pentes_xy(chemin_entree, chemin_sortie);
-
-    if (resultat == EXIT_SUCCESS) {
-        printf("Pentes écrites dans %s\n", chemin_sortie);
+    if (argc != 3) {
+        fprintf(stderr, "Utilisation : %s elevations.tif pentes_3bandes.tif\n", argv[0]);
+        return EXIT_FAILURE;
     }
-
+    int resultat = creer_pentes_xy(argv[1], argv[2]);
+    if (resultat == EXIT_SUCCESS) printf("Pentes écrites dans %s\n", argv[2]);
     return resultat;
 }
 
-// vibe coded with Claude Sonnet 5.5, and ChatGPT 6.2 Astra
+// coded with Claude Sonnet 5.5, and ChatGPT 6.2 Astra
